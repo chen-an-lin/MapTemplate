@@ -1,0 +1,13 @@
+{
+  "name": "map-template-node",
+  "version": "1.0.0",
+  "description": "圖台範本：Node.js 後端動態產生 GeoJSON / CSV / KML",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node scripts/check.js",
+    "filter-boundaries": "node scripts/filter-boundaries.js"
+  }
+}

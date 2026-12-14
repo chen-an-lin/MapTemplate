@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圖台</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="toggle" type="button" aria-label="開關圖層選單">圖層</button>
+
+<aside id="sidebar">
+  <header>
+    <h1>圖台</h1>
+    <p id="status">載入中…</p>
+  </header>
+
+  <div class="section">
+    <label class="field">底圖
+      <select id="basemap">
+        <option value="emap">臺灣通用電子地圖</option>
+        <option value="photo">正射影像</option>
+        <option value="osm">OpenStreetMap</option>
+      </select>
+    </label>
+    <input id="search" type="search" placeholder="搜尋圖層名稱" aria-label="搜尋圖層名稱">
+  </div>
+
+  <div id="layers"></div>
+</aside>
+
+<div id="map"></div>
+<div id="coords"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
